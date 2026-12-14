@@ -150,6 +150,19 @@ p{margin:0 0 1em}
 .entete .conteneur{display:flex;align-items:center;justify-content:space-between;gap:24px;height:80px}
 .entete .logo img{height:44px;width:auto}
 .entete .btn{padding:12px 22px;font-size:1rem}
+.entete .conteneur{position:relative;z-index:30}
+.nav-droite{display:flex;align-items:center;gap:14px}
+.menu-services{position:relative}
+.menu-services summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:8px;color:#fff;font-weight:800;padding:11px 20px;border:2px solid rgba(255,255,255,.45);border-radius:999px;transition:background .3s,color .3s}
+.menu-services summary::-webkit-details-marker{display:none}
+.menu-services summary:hover,.menu-services[open] summary{background:#fff;color:var(--nuit)}
+.menu-services summary svg{width:16px;height:16px;transition:transform .3s var(--courbe)}
+.menu-services[open] summary svg{transform:rotate(180deg)}
+.menu-services ul{position:absolute;right:0;top:calc(100% + 10px);min-width:290px;list-style:none;margin:0;padding:10px;background:#fff;border-radius:18px;box-shadow:0 24px 60px rgba(15,22,40,.35);animation:deroule .35s var(--courbe)}
+@keyframes deroule{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.menu-services li a{display:block;padding:12px 14px;border-radius:12px;color:var(--nuit);font-weight:700;text-decoration:none}
+.menu-services li a:hover{background:var(--gris)}
+.menu-services li a[aria-current]{color:var(--orange-fonce)}
 .heros{background:var(--nuit);color:#fff;position:relative;isolation:isolate;overflow:hidden;padding:130px 0 84px}
 .heros::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(900px 600px at 75% 20%,rgba(46,87,81,.55),transparent 70%),radial-gradient(700px 500px at 0% 100%,rgba(255,90,31,.16),transparent 70%)}
 .heros .conteneur{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
@@ -208,7 +221,7 @@ p{margin:0 0 1em}
 .js .monte{opacity:0;transform:translateY(40px);transition:opacity .9s var(--courbe),transform .9s var(--courbe)}
 .js .monte.vu{opacity:1;transform:none}
 @media (max-width:980px){.heros .conteneur,.texte-intro{grid-template-columns:1fr;gap:36px}.photo{aspect-ratio:16/10}.prestations{grid-template-columns:repeat(2,minmax(0,1fr))}.engagements ul{grid-template-columns:repeat(2,minmax(0,1fr))}.pied .grille{grid-template-columns:1fr 1fr}}
-@media (max-width:600px){.prestations,.autres,.engagements ul,.pied .grille{grid-template-columns:1fr}.entete .btn{display:none}.heros{padding-top:110px}
+@media (max-width:600px){.prestations,.autres,.engagements ul,.pied .grille{grid-template-columns:1fr}.nav-droite .btn{display:none}.menu-services ul{right:-6px;min-width:260px}.heros{padding-top:110px}
   body{padding-bottom:84px}
   .barre-mobile{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:12px;right:12px;bottom:12px;z-index:20}
   .barre-mobile .btn{justify-content:center;padding:15px 10px;font-size:1.05rem;box-shadow:0 12px 30px rgba(31,42,68,.35)}}
@@ -221,7 +234,13 @@ p{margin:0 0 1em}
 <header class="entete">
   <div class="conteneur">
     <a class="logo" href="./" aria-label="Arkéo BTP, accueil"><img src="img/logo-arkeo-blanc.png" alt="Arkéo BTP" width="766" height="326"></a>
-    <a class="btn btn-orange" href="./#contact">Devis gratuit</a>
+    <div class="nav-droite">
+      <details class="menu-services">
+        <summary>Services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <ul><li><a href="renovation-antibes.html">Rénovation de maison et d&#x27;appartement</a></li><li><a href="extension-maison-antibes.html" aria-current="page">Extension de maison</a></li><li><a href="amenagement-interieur-antibes.html">Aménagement intérieur</a></li><li><a href="travaux-exterieurs-antibes.html">Travaux extérieurs</a></li></ul>
+      </details>
+      <a class="btn btn-orange" href="./#contact">Devis gratuit</a>
+    </div>
   </div>
 </header>
 <main id="contenu">
@@ -317,6 +336,7 @@ p{margin:0 0 1em}
 document.documentElement.classList.add('js');
 const c=document.querySelectorAll('.monte');
 if('IntersectionObserver' in window){const o=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('vu');o.unobserve(x.target);}}),{rootMargin:'0px 0px -8% 0px'});c.forEach(n=>o.observe(n));}else c.forEach(n=>n.classList.add('vu'));
+const m=document.querySelector('.menu-services');document.addEventListener('click',ev=>{if(m.open&&!m.contains(ev.target))m.open=false;});document.addEventListener('keydown',ev=>{if(ev.key==='Escape')m.open=false;});
 </script>
 </body>
 </html>
