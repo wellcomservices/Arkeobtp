@@ -170,9 +170,11 @@ p{margin:0 0 1em}
 .prestations h3{font-size:1.2rem;margin-bottom:8px;display:flex;gap:10px;align-items:baseline}
 .prestations h3::before{content:"";flex:none;width:10px;height:10px;background:var(--orange);transform:rotate(45deg) translateY(-2px)}
 .prestations p{margin:0;color:var(--doux)}
-.engagements{background:var(--vert);color:#fff}
+.engagements{background:var(--nuit);color:#fff;position:relative;isolation:isolate;overflow:hidden}
+.engagements::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(700px 400px at 90% 10%,rgba(46,87,81,.55),transparent 70%)}
+.engagements .surtitre::before{background:var(--orange)}
 .engagements ul{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
-.engagements li{border-top:2px solid rgba(255,255,255,.35);padding-top:18px}
+.engagements li{border-top:2px solid rgba(255,90,31,.7);padding-top:18px}
 .engagements b{display:block;font-size:1.15rem;margin-bottom:6px}
 .engagements span{color:rgba(255,255,255,.85)}
 .engagements .surtitre{color:#fff}
