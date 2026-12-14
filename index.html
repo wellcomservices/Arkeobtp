@@ -167,6 +167,9 @@ p{margin:0 0 1em}
 .service .num{position:absolute;top:22px;left:24px;font-weight:800;font-size:.95rem;background:rgba(255,255,255,.16);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:5px 13px}
 .service h3{font-size:1.55rem;margin-bottom:8px}
 .service p{margin:0;color:rgba(255,255,255,.88);font-size:1rem}
+.service h3 a{color:inherit;text-decoration:none}
+.service h3 a::after{content:"";position:absolute;inset:0;z-index:1}
+.service .voir{margin-top:14px;font-weight:800;color:var(--orange-clair);font-size:.97rem}
 .service .details{display:grid;grid-template-rows:0fr;transition:grid-template-rows .55s var(--courbe),margin .55s}
 .service ul{list-style:none;padding:0;margin:0;overflow:hidden}
 .service li{padding:5px 0 5px 22px;position:relative;font-size:.97rem;color:rgba(255,255,255,.92)}
@@ -352,13 +355,15 @@ p{margin:0 0 1em}
 
 /* Pied */
 .pied{background:var(--nuit-2);color:rgba(255,255,255,.78);padding:56px 0 30px;font-size:.95rem}
-.pied .grille{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:40px}
+.pied .liste-pied{list-style:none;padding:0;margin:0}.pied .liste-pied li{margin-bottom:6px}
+.pied .grille{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px}
 .pied h3{color:#fff;font-size:1rem;margin-bottom:12px}
 .pied a{color:#fff;text-decoration:none}
 .pied a:hover{text-decoration:underline}
 .pied .logo-pied{display:inline-block;margin-bottom:16px}
 .pied .logo-pied img{height:46px;width:auto}
 .pied .bas{border-top:1px solid rgba(255,255,255,.14);padding-top:22px;font-size:.88rem;display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+@media (max-width:980px){.pied .grille{grid-template-columns:1fr 1fr}}
 @media (max-width:760px){.pied .grille{grid-template-columns:1fr;gap:28px}}
 
 /* Barre d'appel mobile */
@@ -456,30 +461,34 @@ p{margin:0 0 1em}
       <article class="service monte">
         <img src="img/renovation.webp" alt="Cuisine en cours de rénovation" loading="lazy" width="900" height="1350">
         <span class="num">01</span>
-        <h3>Rénovation</h3>
+        <h3><a href="renovation-antibes.html">Rénovation</a></h3>
         <p>Votre maison ou votre appartement retrouve une seconde vie.</p>
         <div class="details"><ul><li>Ouverture de murs</li><li>Reprise de maçonnerie</li><li>Redistribution des pièces</li><li>Rénovation complète</li></ul></div>
+        <span class="voir" aria-hidden="true">En savoir plus →</span>
       </article>
       <article class="service monte d1">
         <img src="img/extension.webp" alt="Extension de maison en cours de construction" loading="lazy" width="900" height="675">
         <span class="num">02</span>
-        <h3>Extension</h3>
+        <h3><a href="extension-maison-antibes.html">Extension</a></h3>
         <p>Gagnez des mètres carrés sans quitter la maison que vous aimez.</p>
         <div class="details"><ul><li>Étude de faisabilité</li><li>Fondations et dalle</li><li>Élévation des murs</li><li>Raccord à l'existant</li></ul></div>
+        <span class="voir" aria-hidden="true">En savoir plus →</span>
       </article>
       <article class="service monte d2">
         <img src="img/interieur.webp" alt="Pièce intérieure en cours d'aménagement" loading="lazy" width="900" height="600">
         <span class="num">03</span>
-        <h3>Intérieur</h3>
+        <h3><a href="amenagement-interieur-antibes.html">Intérieur</a></h3>
         <p>Un intérieur repensé, pratique et impeccablement fini.</p>
         <div class="details"><ul><li>Cloisons et plafonds</li><li>Salle de bain, cuisine</li><li>Chapes et sols</li><li>Aménagement de combles</li></ul></div>
+        <span class="voir" aria-hidden="true">En savoir plus →</span>
       </article>
       <article class="service monte d3">
         <img src="img/exterieur.webp" alt="Pose de pavés pour une terrasse" loading="lazy" width="900" height="600">
         <span class="num">04</span>
-        <h3>Extérieur</h3>
+        <h3><a href="travaux-exterieurs-antibes.html">Extérieur</a></h3>
         <p>Des extérieurs solides, pensés pour le climat de la Côte d'Azur.</p>
         <div class="details"><ul><li>Murets et clôtures</li><li>Terrasses et allées</li><li>Murs de soutènement</li><li>Enduits de façade</li></ul></div>
+        <span class="voir" aria-hidden="true">En savoir plus →</span>
       </article>
     </div>
   </div>
@@ -664,6 +673,10 @@ p{margin:0 0 1em}
         <span class="logo-pied"><img src="img/logo-arkeo-blanc.png" alt="Arkéo BTP" width="766" height="326" loading="lazy"></span>
         <p>Artisan maçon à Antibes et alentours. Rénovation, extension, aménagement intérieur et travaux extérieurs.</p>
         <p>Assurance décennale : MIC Insurance</p>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul class="liste-pied"><li><a href="renovation-antibes.html">Rénovation de maison et d&#x27;appartement</a></li><li><a href="extension-maison-antibes.html">Extension de maison</a></li><li><a href="amenagement-interieur-antibes.html">Aménagement intérieur</a></li><li><a href="travaux-exterieurs-antibes.html">Travaux extérieurs</a></li></ul>
       </div>
       <div>
         <h3>Contact</h3>
