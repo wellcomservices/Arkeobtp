@@ -111,7 +111,8 @@ p{margin:0 0 1em}
 .heros{position:relative;background:var(--nuit);color:#fff;overflow:hidden;isolation:isolate;min-height:100svh;display:flex;align-items:center}
 .heros::before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(900px 600px at 70% 30%,rgba(46,87,81,.5),transparent 70%),radial-gradient(700px 500px at 0% 100%,rgba(255,90,31,.16),transparent 70%)}
 .heros .conteneur{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:64px;padding:130px 0 90px}
-.heros h1{font-size:clamp(2.9rem,6.6vw,5.6rem);font-weight:800;letter-spacing:-.045em;line-height:.98;margin:22px 0 26px}
+.heros h1{font-size:clamp(2.9rem,6.6vw,5.6rem);font-weight:800;letter-spacing:-.045em;line-height:.98;margin:0 0 26px}
+.heros h1 .pastille{display:flex;width:fit-content;margin:0 0 22px;letter-spacing:normal;line-height:1.4}
 .mot{display:inline-block;overflow:hidden;vertical-align:bottom;padding-bottom:.06em}
 .mot>span{display:inline-block;transform:translateY(105%);animation:monte 1s var(--courbe) forwards}
 .heros h1 .accent{color:var(--orange-clair)}
@@ -398,8 +399,8 @@ p{margin:0 0 1em}
 <section class="heros" aria-labelledby="titre-heros">
   <div class="conteneur">
     <div>
-      <span class="pastille fondu" style="animation-delay:.1s"><i></i>Artisan maçon à Antibes et alentours</span>
       <h1 id="titre-heros">
+        <span class="pastille fondu" style="animation-delay:.1s"><i></i>Artisan maçon à Antibes et alentours</span>
         <span class="mot"><span style="animation-delay:.25s">Votre</span></span>
         <span class="mot"><span style="animation-delay:.33s">maison</span></span>
         <span class="mot"><span style="animation-delay:.41s">entre</span></span>
@@ -447,8 +448,8 @@ p{margin:0 0 1em}
 <section class="section" id="services" aria-labelledby="titre-services">
   <div class="conteneur">
     <div class="centre monte">
-      <span class="surtitre">Ce que je fais</span>
-      <h2 id="titre-services">Quel est votre projet&nbsp;?</h2>
+      <span class="surtitre">Quel est votre projet&nbsp;?</span>
+      <h2 id="titre-services">Vos travaux de maçonnerie à Antibes</h2>
       <p class="intro">Du petit chantier à l'agrandissement de votre maison, je réalise vos travaux de maçonnerie de A à Z, avec le même soin.</p>
     </div>
     <div class="services">
@@ -492,7 +493,7 @@ p{margin:0 0 1em}
     </div>
     <div class="monte d1">
       <span class="surtitre">L'exigence d'un artisan</span>
-      <h2 id="titre-exigence">Un artisan, pas un intermédiaire.</h2>
+      <h2 id="titre-exigence">Un artisan maçon, pas un intermédiaire.</h2>
       <p class="citation">Celui qui vient chez vous, fait le devis et réalise les travaux, c'est <em>la même personne</em>.</p>
       <p>Maçon depuis de nombreuses années, je mets mon savoir-faire au service de votre maison, avec le souci du travail bien fait. Vous savez toujours qui est chez vous, et vous avez toujours la bonne personne au bout du fil.</p>
       <div class="engagements">
@@ -520,7 +521,7 @@ p{margin:0 0 1em}
   <div class="conteneur">
     <div class="centre monte">
       <span class="surtitre">Simple et transparent</span>
-      <h2 id="titre-methode">Comment ça se passe</h2>
+      <h2 id="titre-methode">Comment se passent vos travaux</h2>
       <p class="intro">Quatre étapes, et vous savez toujours où en est votre chantier.</p>
     </div>
     <div class="etapes-wrap" id="etapes">
@@ -539,9 +540,9 @@ p{margin:0 0 1em}
 <section class="section zone" id="zone" aria-labelledby="titre-zone">
   <div class="conteneur deux-col">
     <div class="monte">
-      <span class="surtitre">Zone d'intervention</span>
-      <h2 id="titre-zone">Près de chez vous</h2>
-      <p>J'interviens à Antibes et alentours, dans toutes les communes voisines.</p>
+      <span class="surtitre">Près de chez vous</span>
+      <h2 id="titre-zone">Votre maçon à Antibes et alentours</h2>
+      <p>Basé à Antibes, je réalise vos travaux de maçonnerie, de rénovation et d'extension dans toute la commune, de Juan-les-Pins au Cap d'Antibes, et dans les villes voisines.</p>
       <ul class="communes">
         <li class="principal">Antibes</li><li>Juan-les-Pins</li><li>Golfe-Juan</li><li>Vallauris</li><li>Biot</li><li>Valbonne</li><li>Villeneuve-Loubet</li><li>Cagnes-sur-Mer</li>
       </ul>
@@ -572,8 +573,8 @@ p{margin:0 0 1em}
 <section class="section faq-section" id="faq" aria-labelledby="titre-faq">
   <div class="conteneur faq-grille">
     <div class="faq-intro monte">
-      <span class="surtitre">Questions fréquentes</span>
-      <h2 id="titre-faq">Vous vous demandez…</h2>
+      <span class="surtitre">Vous vous demandez…</span>
+      <h2 id="titre-faq">Vos questions sur vos travaux</h2>
       <p class="intro">Les réponses aux questions qu'on me pose le plus souvent avant un chantier.</p>
       <div class="faq-appel">
         <p><b>Une autre question&nbsp;?</b><br>Le plus simple, c'est d'en parler.</p>
@@ -621,7 +622,7 @@ p{margin:0 0 1em}
   <div class="conteneur grille">
     <div class="monte">
       <span class="surtitre" style="color:#fff">Devis gratuit</span>
-      <h2 id="titre-contact">Un projet en tête&nbsp;? Parlons&#8209;en.</h2>
+      <h2 id="titre-contact">Un projet de travaux&nbsp;? Parlons&#8209;en.</h2>
       <p class="accroche">Décrivez votre projet en quelques lignes : je vous rappelle pour en discuter et convenir d'une visite. Le devis est gratuit et sans engagement.</p>
       <div class="coord">
         <a href="tel:+33601762947"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg></span><span><small>Plutôt par téléphone&nbsp;?</small><b>06 01 76 29 47</b></span></a>
